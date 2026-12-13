@@ -11,7 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="appendix.pdf">Online appendix (PDF)</a> ·
+  Paper ·
+  <a href="appendix.pdf">Appendix</a> ·
   <a href="#environment">Setup</a> ·
   <a href="#inference">Inference</a>
 </p>
@@ -22,7 +23,7 @@
 
 - [ ] Upload the complete training code.
 
-## Online appendix
+## Appendix
 
 | Section | Topic | Page |
 | --- | --- | --- |
