@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+*.pyd
+*.o
+build/
+dist/
+.venv/
+.env
+predictions.npy
+.DS_Store
+Thumbs.db
